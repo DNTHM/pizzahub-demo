@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[3556,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js","/pizzahub-demo/_next/static/chunks/2m-czb8w40ngj.js"],"AdminSidebar"]
+3:I[39756,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js"],"default"]
+4:I[37457,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js"],"default"]
+0:{"rsc":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/pizzahub-demo/_next/static/chunks/2m-czb8w40ngj.js","async":true}]],["$","div",null,{"className":"flex min-h-dvh bg-paper","children":[["$","$L2",null,{}],["$","main",null,{"className":"min-w-0 flex-1 px-5 pb-4 pt-4 md:px-6","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"0Qm8JFD8l9RHvbrFKxcTR"}

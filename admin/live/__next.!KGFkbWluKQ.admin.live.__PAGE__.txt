@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[47257,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js"],"ClientPageRoot"]
+3:I[55473,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js","/pizzahub-demo/_next/static/chunks/2m-czb8w40ngj.js","/pizzahub-demo/_next/static/chunks/3m7kt3m3mq931.js","/pizzahub-demo/_next/static/chunks/18b6cofcfn9qj.js"],"default"]
+6:I[97367,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/pizzahub-demo/_next/static/chunks/3m7kt3m3mq931.js","async":true}],["$","script","script-1",{"src":"/pizzahub-demo/_next/static/chunks/18b6cofcfn9qj.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"0Qm8JFD8l9RHvbrFKxcTR"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

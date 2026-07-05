@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[98882,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js","/pizzahub-demo/_next/static/chunks/2m-czb8w40ngj.js","/pizzahub-demo/_next/static/chunks/3yan0c127xfsi.js","/pizzahub-demo/_next/static/chunks/3ieo1z3wj02_5.js","/pizzahub-demo/_next/static/chunks/18b6cofcfn9qj.js"],"OverviewDashboard"]
+3:I[97367,["/pizzahub-demo/_next/static/chunks/05-c3ty_6dwfk.js","/pizzahub-demo/_next/static/chunks/1-8s9_t85wwr4.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/pizzahub-demo/_next/static/chunks/3yan0c127xfsi.js","async":true}],["$","script","script-1",{"src":"/pizzahub-demo/_next/static/chunks/3ieo1z3wj02_5.js","async":true}],["$","script","script-2",{"src":"/pizzahub-demo/_next/static/chunks/18b6cofcfn9qj.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"0Qm8JFD8l9RHvbrFKxcTR"}
+5:null
